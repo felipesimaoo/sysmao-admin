@@ -1,6 +1,7 @@
 import axios from 'axios'
 
-const API_URL = import.meta.env.VITE_API_URL || 'https://drikamodas-estoque-production.up.railway.app'
+const API_URL = import.meta.env.VITE_API_URL || 'https://sysmao-production.up.railway.app'
+
 
 const api = axios.create({ baseURL: API_URL, headers: { 'Content-Type': 'application/json' } })
 
